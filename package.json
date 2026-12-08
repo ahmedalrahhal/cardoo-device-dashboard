@@ -1,0 +1,16 @@
+{
+  "name": "device-fleet-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small device telemetry dashboard: simulated IoT devices post heartbeats, the dashboard shows battery, firmware and offline alerts.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node simulate.js",
+    "demo": "node simulate.js --seed"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
